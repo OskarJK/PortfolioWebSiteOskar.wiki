@@ -1,0 +1,1 @@
+Strona portfolio prezentująca projekty, umiejętności i doświadczenie zawodowe. Zbudowana jako aplikacja fullstack — backend Django wystawia REST API, frontend React konsumuje dane i renderuje interfejs użytkownika.
